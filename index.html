@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creator Bio Stack</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="app-shell">
+        <section class="profile-card">
+            <div class="profile-header">
+                <div>
+                    <p class="eyebrow">Creator Profile</p>
+                    <h1 id="creatorName">Nena ram</h1>
+                    <p class="bio-text">Social Bio Link Builder (Creator Profile)</p>
+                </div>
+                <button id="themeToggle" class="theme-toggle" type="button">Dark Mode</button>
+            </div>
+            <div class="profile-stats">
+                <div>
+                    <span class="stat-label">Followers</span>
+                    <strong id="followersCount">1000</strong>
+                </div>
+                <div class="badge-wrapper">
+                    <span id="verifiedBadge" class="verified-badge hidden">Verified Creator</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-block">
+                <h2>Profile Preview</h2>
+                <p class="panel-copy">Your saved links appear below. Tap to open them in a new tab.</p>
+                <div id="linksPreview" class="links-preview" aria-live="polite"></div>
+            </div>
+
+            <div class="panel-block">
+                <h2>Add a new link</h2>
+                <form id="linkForm" class="link-form">
+                    <label for="linkTitle">Title</label>
+                    <input id="linkTitle" name="linkTitle" type="text" placeholder="Instagram, YouTube, Portfolio"
+                        required />
+
+                    <label for="linkUrl">URL</label>
+                    <input id="linkUrl" name="linkUrl" type="url" placeholder="https://example.com" required />
+
+                    <p id="errorMessage" class="error-message" aria-live="assertive"></p>
+
+                    <button type="submit" class="primary-button">Add Link</button>
+                </form>
+            </div>
+
+            <div class="panel-block stats-panel">
+                <h2>Manage Bio Stack</h2>
+                <p class="panel-copy">Links and theme preferences persist after refresh automatically.</p>
+                <div class="manager-summary">
+                    <div><strong id="linkCount">0</strong> links saved</div>
+                    <div id="storageStatus">Ready</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
